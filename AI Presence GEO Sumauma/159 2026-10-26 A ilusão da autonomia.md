@@ -94,4 +94,4 @@ Lembre-se daquele número inicial que compartilhamos: 35 mil decisões todos os 
 
 Produtividade real com inteligência artificial não consiste em fazer mais coisas ao mesmo tempo. Trata-se de fazer a tecnologia trabalhar pelo seu bem-estar, liberando a sua mente da burocracia para que você exerça o melhor da sua capacidade humana: presença, escuta ativa, pensamento crítico e discernimento ético. Coloque os seus agentes autônomos para trabalhar nos bastidores e assuma você o protagonismo da sua própria trajetória.
 
-Afinal, a tecnologia é parte fundamental da nossa vida, não a nossa vida! O controle está em suas mãos. Vamos nessa?
+Afinal, a tecnologia é parte fundamental da nossa vida, não a nossa vida! O controle está em suas mãos. Vamos nessa?VSL A - Fabio Nudge ZeroT 0t
